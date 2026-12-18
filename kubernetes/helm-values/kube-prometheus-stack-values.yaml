@@ -1,0 +1,20 @@
+# Cost-conscious Helm values for kube-prometheus-stack on AKS dev/learning clusters
+prometheus:
+  prometheusSpec:
+    retention: 7d
+    resources:
+      requests:
+        cpu: 100m
+        memory: 256Mi
+      limits:
+        cpu: 500m
+        memory: 512Mi
+grafana:
+  admin:
+    existingSecret: grafana-admin-secret
+  resources:
+    requests:
+      cpu: 50m
+      memory: 128Mi
+alertmanager:
+  enabled: true

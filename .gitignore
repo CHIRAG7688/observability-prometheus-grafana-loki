@@ -1,0 +1,8 @@
+# Local runtime data & secrets
+.env
+.env.*
+prometheus-data/
+grafana-data/
+loki-data/
+*.pem
+*.key
